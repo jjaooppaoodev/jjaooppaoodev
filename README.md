@@ -38,7 +38,7 @@
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jjaooppaoodev&theme=dark&v=2" height="151" alt="Streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jjaooppaoodev&theme=dark&v=3" height="151" alt="Streak">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjaooppaoodev&layout=compact&theme=dark&v=2" height="151" alt="Most used languages">
 
 </div>
