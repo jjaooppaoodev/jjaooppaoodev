@@ -1,4 +1,3 @@
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jjaooppaoodev&layout=compact&theme=dark)
 
 <p align = "center">
   <img  src = "https://github-readme-stats.vercel.app/api?username=jjaooppaoodev&show_icons=true&theme=dark&line_height=27">
