@@ -1,5 +1,5 @@
 
- align = "center">
+ <align = "center">
  <img  src="https://github-readme-streak-stats.herokuapp.com/?user=jjaooppaoodev&show_icons=true&locale=en&layout=compact&theme=dark&line_height=0" />
 
 
