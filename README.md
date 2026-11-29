@@ -74,7 +74,7 @@
 
 ## 🌍 Languages
 
-🇧🇷 Portuguese: Native
+ᴘᴛ/🇧🇷 Portuguese: Native
 
 🇺🇸 English: Intermediate
 
