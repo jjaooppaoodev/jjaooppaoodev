@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&theme=dark&show_icons=true)
+?theme=neon
 <!--
 **jjaooppaoodev/jjaooppaoodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
