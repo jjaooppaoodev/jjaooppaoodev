@@ -38,8 +38,8 @@
 
 ## 📊 GitHub Stats
 
-<img src="https://streak-stats.demolab.com/?user=jjaooppaoodev&theme=dark&v=4" height="151" alt="Streak">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjaooppaoodev&layout=compact&theme=dark&v=3" height="151" alt="Most used languages">
+<img src="https://streak-stats.demolab.com/?user=jjaooppaoodev&theme=dark&v=5" height="151" alt="Streak">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jjaooppaoodev&layout=compact&theme=dark&v=5" height="151" alt="Most used languages">
 
 </div>
 
