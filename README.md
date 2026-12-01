@@ -45,13 +45,7 @@
 
 ---
 
-<div align="center">
 
-## 🌐 My Projects
-
-[![Website](https://img.shields.io/badge/My_First_Website-2B6CB0?style=for-the-badge&logo=githubpages&logoColor=white)](https://jjaooppaoodev.github.io/websites-tests/)
-
-</div>
 
 ---
 
